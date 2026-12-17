@@ -3,7 +3,7 @@
 
 package:
   name: r-ggjoy
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d2f778bc40203d7fbb7c81b40beed8614c36ea10448e911663cc6109aa685504
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
